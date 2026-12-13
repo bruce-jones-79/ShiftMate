@@ -44,7 +44,7 @@ The planned development tools include:
 
 - Android Studio
 - Android SDK
-- Java or Kotlin
+- Java 
 - Justinmind for wireframe design
 - GitHub for source code and project documentation
 
